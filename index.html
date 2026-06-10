@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang ="ru">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=devicewidth, initial-scale=1.0">
+        <title>Планировщик дел TrinyPlan</title>
+    </head>
+    <body>
+        <div class="app-container">
+        <hl>TrinyPlan - планировщик ваших дел</hl>
+
+            <div class="input-group">
+                <input type="text" id ="taskInput" placeholder="Посмотреть расписание, повторить вышмат...">
+                <button id="addButton">ДОБАВИТЬ</button>
+            </div>
+
+            <div id="tasksContainer" class="tasks-container">
+                <!--вывод задач-->
+            </div>
+            <!-- статистика-->
+             <div class="stats">
+                <span id="total">0</span> задач,
+                <span id="completed">0</span> выполненных
+             </div>
+        </div>
+    
+        <script src="script.js"></script>
+    </body>
+</html>
